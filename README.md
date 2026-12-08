@@ -1,4 +1,4 @@
-SALARYIQ-Job Salary Estimator.
+SalaryIQ-Job Salary Estimator.
 ---
 
 ## Live Demo
